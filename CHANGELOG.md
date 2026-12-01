@@ -4,7 +4,24 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.20.0 — 28 novembre 2026 *(ultima versione)*
+## Versione 1.21.0 — 1 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Le previsioni hanno una carta tutta loro, a 8 bit: le riconosci subito anche nel feed
+- «Le mie» previsioni sono un elenco: tocchi quella che vuoi e si apre
+
+### Miglioramenti
+- Il Barometro diventa giallo
+- Se sei già sul Poll e lo tocchi di nuovo, si apre subito la creazione di un sondaggio
+- Nel profilo i tuoi numeri si toccano: aprono i sondaggi votati, quelli creati e le tue previsioni
+
+### Correzioni
+- Sui telefoni stretti le previsioni con cinque risposte non si schiacciano più
+- Il messaggio «si chiuda fra più di un'ora» esce solo quando c'entra davvero
+
+---
+
+## Versione 1.20.0 — 28 novembre 2026
 
 ### Novità
 - Arriva il livello, da 1 a 100: sale con quello che fai ogni giorno, e lo vedi sull'adesivo del profilo

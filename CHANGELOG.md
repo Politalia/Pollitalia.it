@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.21.0 — 1 dicembre 2026 *(ultima versione)*
+## Versione 1.21.1 — 1 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- Dietro le quinte prepariamo l'arrivo dei giochi
+
+---
+
+## Versione 1.21.0 — 1 dicembre 2026
 
 ### Novità
 - Le previsioni hanno una carta tutta loro, a 8 bit: le riconosci subito anche nel feed

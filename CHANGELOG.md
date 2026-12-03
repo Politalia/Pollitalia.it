@@ -4,7 +4,29 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.21.1 — 1 dicembre 2026 *(ultima versione)*
+## Versione 1.22.0 — 2 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Arriva la serie del Poll del giorno: lo voti ogni giorno e la fiammella sale. Salti un giorno e riparte da zero
+- «Quanto mi conosci?» ha i mazzi a tema: Amore, Amici, Soldi, Famiglia
+- La mattina dopo scopri com'è finito il Poll del giorno che hai votato, e quanti la pensavano come te
+- Nel ritratto ci sono vestiti nuovi: canotte, top e t-shirt
+- In chat arrivano le spunte (✓ mandato, ✓✓ arrivato, azzurre letto) e «sta scrivendo…»
+- Un messaggio lo puoi modificare per 15 minuti ed eliminare per tutti entro un'ora
+- Doppio tocco su un messaggio per mettere il cuore
+
+### Miglioramenti
+- Quando esce l'esito di una previsione, vedi quanti ci hanno preso
+- Il link di una sfida mandato in chat ha la sua anteprima
+- Nel profilo puoi spegnere le conferme di lettura
+
+### Correzioni
+- Le GIF appena mandate nei commenti si vedono subito anche nell'app
+- Le sfide condivise dall'app hanno un link che si apre davvero
+
+---
+
+## Versione 1.21.1 — 1 dicembre 2026
 
 ### Miglioramenti
 - Dietro le quinte prepariamo l'arrivo dei giochi

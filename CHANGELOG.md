@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.1 — 4 dicembre 2026 *(ultima versione)*
+## Versione 1.23.2 — 4 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- La matita sul ritratto ora apre le locandine, e in fondo scegli se cambiare personaggio o locandina
+
+---
+
+## Versione 1.23.1 — 4 dicembre 2026
 
 ### Miglioramenti
 - Nell'app, quando esce una versione nuova, te lo diciamo: tocchi «Aggiorna» e ce l'hai subito

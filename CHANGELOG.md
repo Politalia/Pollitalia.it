@@ -4,7 +4,17 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.0 — 3 dicembre 2026 *(ultima versione)*
+## Versione 1.23.1 — 4 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- Nell'app, quando esce una versione nuova, te lo diciamo: tocchi «Aggiorna» e ce l'hai subito
+
+### Correzioni
+- Piccole correzioni nella Sala giochi su iPhone
+
+---
+
+## Versione 1.23.0 — 3 dicembre 2026
 
 ### Novità
 - Nuovo tipo in «Chi sei»: l'Oracolo, con la card d'oro nel profilo

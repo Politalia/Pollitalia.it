@@ -4,7 +4,22 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.22.0 — 2 dicembre 2026 *(ultima versione)*
+## Versione 1.23.0 — 3 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Nuovo tipo in «Chi sei»: l'Oracolo, con la card d'oro nel profilo
+- In Gioca c'è «Chi ti conosce meglio»: chi ti indovina di più in tutte le tue sfide
+- Se qualcuno ti supera in cima a una tua sfida, ti arriva «Ti hanno superato»
+
+### Miglioramenti
+- Un contenuto sparisce solo se lo segnalano più di 10 persone
+
+### Correzioni
+- Su iPhone il campo della chat resta attaccato alla tastiera
+
+---
+
+## Versione 1.22.0 — 2 dicembre 2026
 
 ### Novità
 - Arriva la serie del Poll del giorno: lo voti ogni giorno e la fiammella sale. Salti un giorno e riparte da zero

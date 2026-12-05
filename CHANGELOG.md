@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.3 — 5 dicembre 2026 *(ultima versione)*
+## Versione 1.23.4 — 5 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- La sala giochi ora ha il suo ingresso: insegna al neon, tocchi start ed entri
+
+---
+
+## Versione 1.23.3 — 5 dicembre 2026
 
 ### Miglioramenti
 - Su iPhone la sala giochi si vede tutta, senza cabinati tagliati

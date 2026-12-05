@@ -4,7 +4,15 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.2 — 4 dicembre 2026 *(ultima versione)*
+## Versione 1.23.3 — 5 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- Su iPhone la sala giochi si vede tutta, senza cabinati tagliati
+- Mentre cambi personaggio puoi passare alle locandine con un tocco
+
+---
+
+## Versione 1.23.2 — 4 dicembre 2026
 
 ### Miglioramenti
 - La matita sul ritratto ora apre le locandine, e in fondo scegli se cambiare personaggio o locandina

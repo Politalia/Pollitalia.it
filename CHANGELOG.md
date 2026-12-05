@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.5 — 5 dicembre 2026 *(ultima versione)*
+## Versione 1.23.6 — 5 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Anima gemella si apre subito: il radar gira da quando entri, niente più cerchio fermo
+
+---
+
+## Versione 1.23.5 — 5 dicembre 2026
 
 ### Correzioni
 - Nella sala giochi «Quanto mi conosci?» non resta più tagliato

@@ -4,7 +4,20 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.4 — 5 dicembre 2026 *(ultima versione)*
+## Versione 1.23.5 — 5 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Nella sala giochi «Quanto mi conosci?» non resta più tagliato
+- Scorrendo fra i giochi, quello davanti torna sempre al centro
+- Sul profilo di chi ha una locandina, anche la barra in alto ha i suoi colori
+
+### Miglioramenti
+- Anima gemella spiega meglio come funziona: più voti, più il radar ti trova chi vota come te
+- Nell'app, dopo «Aggiorna», ti diciamo a quale versione sei passato
+
+---
+
+## Versione 1.23.4 — 5 dicembre 2026
 
 ### Miglioramenti
 - La sala giochi ora ha il suo ingresso: insegna al neon, tocchi start ed entri

@@ -4,7 +4,18 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.7 — 6 dicembre 2026 *(ultima versione)*
+## Versione 1.23.8 — 6 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- In chat il messaggio prende la ✓ appena parte, senza restare a lungo con l'orologio
+- La chat scorre in fondo senza scatti e il primo commento parte più svelto
+
+### Correzioni
+- Su iPhone la barra per scrivere in chat resta attaccata alla tastiera anche appena si apre
+
+---
+
+## Versione 1.23.7 — 6 dicembre 2026
 
 ### Miglioramenti
 - Nelle previsioni «Aperte» diventa «Da votare»: quando le hai viste tutte resta lì, pronta per crearne una nuova

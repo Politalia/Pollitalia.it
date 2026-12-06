@@ -4,7 +4,20 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.6 — 5 dicembre 2026 *(ultima versione)*
+## Versione 1.23.7 — 6 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- Nelle previsioni «Aperte» diventa «Da votare»: quando le hai viste tutte resta lì, pronta per crearne una nuova
+- «In attesa» e «Risolte» ora si scorrono in lista: vedi quando chiude ognuna e se ci hai preso
+- Tocchi una previsione della lista e la apri, con ‹ torni dov'eri
+- In classifica entri con 3 previsioni risolte, prese o mancate
+
+### Correzioni
+- Finite le previsioni da votare non ricompare più l'ultima che avevi votato
+
+---
+
+## Versione 1.23.6 — 5 dicembre 2026
 
 ### Correzioni
 - Anima gemella si apre subito: il radar gira da quando entri, niente più cerchio fermo

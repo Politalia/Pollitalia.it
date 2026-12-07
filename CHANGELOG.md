@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.8 — 6 dicembre 2026 *(ultima versione)*
+## Versione 1.23.9 — 7 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Su iPhone «Le tue carte» aperta da una notifica ha di nuovo il tasto indietro al suo posto e si scorre
+
+---
+
+## Versione 1.23.8 — 6 dicembre 2026
 
 ### Miglioramenti
 - In chat il messaggio prende la ✓ appena parte, senza restare a lungo con l'orologio

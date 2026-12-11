@@ -4,7 +4,23 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.23.9 — 7 dicembre 2026 *(ultima versione)*
+## Versione 1.24.0 — 11 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- «Quanto mi conosci?»: il link della sfida si tocca per mandarlo, e c'è «Metti nelle storie» per Instagram
+- La prima volta che apri l'app scarichi subito l'ultima versione
+
+### Correzioni
+- Su iPhone, dopo il quiz, i tasti del tuo risultato restano dentro lo schermo
+- Il «?» del Brainstorming si apre anche mentre scrivi un'Idea milionaria
+- Nel foglio del nuovo sondaggio le scritte non si accavallano più
+- Su iPhone il campo della chat resta attaccato alla tastiera (dalla prossima versione dell'app)
+- Il Poll non resta più fermo su «Non è stato possibile caricare i sondaggi» quando torni da Notifiche, Messaggi o da un'altra app: riprova da solo
+- Su iPhone, mentre scrivi in chat, gli ultimi messaggi restano sopra il campo e vedi subito quello che hai mandato
+
+---
+
+## Versione 1.23.9 — 7 dicembre 2026
 
 ### Correzioni
 - Su iPhone «Le tue carte» aperta da una notifica ha di nuovo il tasto indietro al suo posto e si scorre

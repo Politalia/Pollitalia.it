@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.24.1 — 11 dicembre 2026 *(ultima versione)*
+## Versione 1.24.2 — 11 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Piccole correzioni e preparativi per le novità in arrivo
+
+---
+
+## Versione 1.24.1 — 11 dicembre 2026
 
 ### Correzioni
 - Su iPhone, cercando una GIF nei commenti o in chat, le GIF restano sopra la tastiera

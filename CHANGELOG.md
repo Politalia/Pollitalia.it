@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.24.3 — 11 dicembre 2026 *(ultima versione)*
+## Versione 1.24.4 — 11 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Su Android con la modalità scura i colori dell'app restano giusti: la bandiera, i ritratti, le scelte evidenziate e il tema chiaro
+
+---
+
+## Versione 1.24.3 — 11 dicembre 2026
 
 ### Correzioni
 - Piccole correzioni e preparativi per le novità in arrivo

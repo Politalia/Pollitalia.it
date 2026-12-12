@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.24.7 — 12 dicembre 2026 *(ultima versione)*
+## Versione 1.24.8 — 12 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Mentre crei un sondaggio vedi in alto la scheda come uscirà, con la carta che hai scelto
+
+---
+
+## Versione 1.24.7 — 12 dicembre 2026
 
 ### Correzioni
 - Su iPhone il campo della chat torna sopra la barra in basso

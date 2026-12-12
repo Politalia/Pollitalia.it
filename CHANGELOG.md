@@ -4,7 +4,18 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.24.4 — 11 dicembre 2026 *(ultima versione)*
+## Versione 1.24.5 — 12 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- In chat su Android niente più striscia nera sopra la tastiera
+- Su iPhone commenti, GIF e reazioni si aprono sotto l'ora e restano attaccati alla tastiera
+- Sui telefoni piccoli tutte le risposte dei sondaggi si vedono e si toccano
+- Sul tablet la barra in alto non copre più il logo
+- Toccando i campi di accesso e delle FAQ la pagina non si ingrandisce più
+
+---
+
+## Versione 1.24.4 — 11 dicembre 2026
 
 ### Correzioni
 - Su Android con la modalità scura i colori dell'app restano giusti: la bandiera, i ritratti, le scelte evidenziate e il tema chiaro

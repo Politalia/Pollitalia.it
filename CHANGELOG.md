@@ -4,7 +4,19 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.24.5 — 12 dicembre 2026 *(ultima versione)*
+## Versione 1.24.6 — 12 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Nella Sala giochi c'è un cabinato nuovo. Ancora chiuso, ma conta i giorni
+- Al Radar torna il sonar di prima
+
+### Correzioni
+- Tornando sul Radar la pagina c'è subito, senza attese a metà
+- La barra in basso non si stacca più sugli iPhone con la striscia della home
+
+---
+
+## Versione 1.24.5 — 12 dicembre 2026
 
 ### Correzioni
 - In chat su Android niente più striscia nera sopra la tastiera

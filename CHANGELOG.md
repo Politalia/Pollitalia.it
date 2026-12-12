@@ -4,7 +4,16 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.24.6 — 12 dicembre 2026 *(ultima versione)*
+## Versione 1.24.7 — 12 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Su iPhone il campo della chat torna sopra la barra in basso
+- Nel Radar le schede non cambiano più sotto il dito, e chi hai scartato non torna
+- Sui telefoni piccoli dopo il primo tocco si vede «Tocca di nuovo per votare»
+
+---
+
+## Versione 1.24.6 — 12 dicembre 2026
 
 ### Novità
 - Nella Sala giochi c'è un cabinato nuovo. Ancora chiuso, ma conta i giorni

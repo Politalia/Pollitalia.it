@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.25.1 — 14 dicembre 2026 *(ultima versione)*
+## Versione 1.25.2 — 14 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- La Sala giochi è più fluida, anche sui telefoni meno potenti
+
+---
+
+## Versione 1.25.1 — 14 dicembre 2026
 
 ### Correzioni
 - App un po' più leggera: tolte le vecchie spiegazioni, al loro posto c'è il giro a storie

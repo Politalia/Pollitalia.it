@@ -4,7 +4,15 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.24.8 — 12 dicembre 2026 *(ultima versione)*
+## Versione 1.25.0 — 14 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Appena entri, un giro a storie ti mostra tutto quello che puoi fare. Lo rivedi quando vuoi dal punto interrogativo
+- Sul primo sondaggio e sulla prima idea una mano ti fa vedere come si vota
+
+---
+
+## Versione 1.24.8 — 12 dicembre 2026
 
 ### Novità
 - Mentre crei un sondaggio vedi in alto la scheda come uscirà, con la carta che hai scelto

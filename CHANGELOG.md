@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.25.0 — 14 dicembre 2026 *(ultima versione)*
+## Versione 1.25.1 — 14 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- App un po' più leggera: tolte le vecchie spiegazioni, al loro posto c'è il giro a storie
+
+---
+
+## Versione 1.25.0 — 14 dicembre 2026
 
 ### Novità
 - Appena entri, un giro a storie ti mostra tutto quello che puoi fare. Lo rivedi quando vuoi dal punto interrogativo

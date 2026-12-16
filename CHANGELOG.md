@@ -4,7 +4,25 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.25.3 — 14 dicembre 2026 *(ultima versione)*
+## Versione 1.25.4 — 16 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Su iPhone «Torna alla home» nelle pagine di privacy, termini e cookie non finisce più sotto l'ora
+- L'avviso del limite di sondaggi al giorno si legge tutto
+- Le storie del Sindaco coprono tutto lo schermo e la coccarda si vede intera
+- Dopo il voto, se Avanti tarda, c'è un orologio al posto del vuoto
+- Creando un sondaggio, le carte per vestirlo mostrano la tua domanda e non quella d'esempio
+- Nella multiscelta i pallini delle risposte hanno gli stessi colori della scheda
+- I sondaggi con tre o più risposte hanno colori più vivi e diversi fra loro, come quelli a due
+
+### Miglioramenti
+- La Posta ha l'aeroplano al posto della campanella: messaggi e notifiche stanno lì
+- Prima di pubblicare un sondaggio, una previsione o un'idea vedi la scheda grande, come la vedranno gli altri: Pubblica o Modifica
+- Nella multiscelta un fumetto ti indica il pallino per votare la tua risposta
+
+---
+
+## Versione 1.25.3 — 14 dicembre 2026
 
 ### Novità
 - Il Radar delle persone parte subito: niente più settimana d'attesa per farti trovare

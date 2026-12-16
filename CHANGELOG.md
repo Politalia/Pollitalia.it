@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.25.2 — 14 dicembre 2026 *(ultima versione)*
+## Versione 1.25.3 — 14 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Il Radar delle persone parte subito: niente più settimana d'attesa per farti trovare
+
+---
+
+## Versione 1.25.2 — 14 dicembre 2026
 
 ### Correzioni
 - La Sala giochi è più fluida, anche sui telefoni meno potenti

@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.26.1 — 18 dicembre 2026 *(ultima versione)*
+## Versione 1.26.2 — 18 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Sul telefono, tenendo premuto un titolo o una scritta, non si seleziona più niente
+
+---
+
+## Versione 1.26.1 — 18 dicembre 2026
 
 ### Correzioni
 - Tenendo premuto un pulsante o una foto non si seleziona più la scritta e non si apre il menu per salvarla

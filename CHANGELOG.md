@@ -4,7 +4,32 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.25.4 — 16 dicembre 2026 *(ultima versione)*
+## Versione 1.26.0 — 17 dicembre 2026 *(ultima versione)*
+
+### Miglioramenti
+- Il livello sale appena voti, e quando passi al successivo si fa festa
+- Nel Radar la tua città resta la tua anche quando sei fuori qualche giorno
+- La busta gira le carte una alla volta, in grande
+- Le icone in alto sono tutte in fila e della stessa misura
+
+---
+
+## Versione 1.25.5 — 16 dicembre 2026
+
+### Miglioramenti
+- La barra in basso è nuova: il Poll più grande al centro, le voci a spazi uguali e la tua foto al posto dell'omino
+- Il Radar si apre subito com'era l'ultima volta, senza riquadri vuoti
+
+### Correzioni
+- Nelle chat nuove il campo per scrivere sta in fondo, come nelle altre
+- Se un messaggio in chat non parte, ora l'avviso si vede
+- Senza rete, un invio non riuscito non chiude più il sondaggio che stai scrivendo
+- Nei sondaggi votati i colori delle risposte sono quelli giusti
+- Nelle risposte strette i nomi si leggono interi
+
+---
+
+## Versione 1.25.4 — 16 dicembre 2026
 
 ### Correzioni
 - Su iPhone «Torna alla home» nelle pagine di privacy, termini e cookie non finisce più sotto l'ora

@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.26.0 — 17 dicembre 2026 *(ultima versione)*
+## Versione 1.26.1 — 18 dicembre 2026 *(ultima versione)*
+
+### Correzioni
+- Tenendo premuto un pulsante o una foto non si seleziona più la scritta e non si apre il menu per salvarla
+
+---
+
+## Versione 1.26.0 — 17 dicembre 2026
 
 ### Miglioramenti
 - Il livello sale appena voti, e quando passi al successivo si fa festa

@@ -4,7 +4,15 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.27.1 — 20 dicembre 2026 *(ultima versione)*
+## Versione 1.27.2 — 20 dicembre 2026 *(ultima versione)*
+
+### Migliorato
+- Le GIF arrivano subito: quelle del momento sono già pronte quando apri una chat o la piazza
+
+### Sistemato
+- Scorrendo, il titolo in alto non finisce più sotto le icone
+
+## Versione 1.27.1 — 20 dicembre 2026
 
 ### Novità
 - Le piazze sono aperte: la prima volta un fumetto ti mostra dove trovare quella della tua città

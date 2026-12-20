@@ -4,7 +4,23 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.26.2 — 18 dicembre 2026 *(ultima versione)*
+## Versione 1.27.0 — 20 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Il giro dell'app a storie animate: sondaggi, cerchia, Barometro, giochi, Radar e Piazze in pochi tocchi
+- Nel feed ogni tanto passa un sondaggio del tuo comune, quello che va più forte
+- Le carte che portano in testa al feed si vedono subito, senza riaprire l'app, e quando usi la tua ti diciamo appena parte
+
+### Sistemato
+- Radar: la scheda della persona non esce più dallo schermo sui telefoni piccoli, e «Scrivi» dopo il match apre subito la chat
+- Anima gemella: l'ultimo pezzo, la faccia, non resta più vuoto
+- Sfida e notifiche: «all'80%» e «lo 0%», come si dice
+- Piazza, storie del Sindaco e tutorial: si leggono bene anche col testo grande
+- Profilo: i numeri in basso non sembrano più schiacciati
+
+---
+
+## Versione 1.26.2 — 18 dicembre 2026
 
 ### Correzioni
 - Sul telefono, tenendo premuto un titolo o una scritta, non si seleziona più niente

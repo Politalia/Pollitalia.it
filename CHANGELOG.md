@@ -4,7 +4,15 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.27.3 — 20 dicembre 2026 *(ultima versione)*
+## Versione 1.27.4 — 20 dicembre 2026 *(ultima versione)*
+
+### Migliorato
+- La prima volta nel Radar ti accoglie «Vediamo cosa ti piace»: il quiz parte quando tocchi Iniziamo
+
+### Corretto
+- «Fammi trovare» nel Radar a volte non rispondeva
+
+## Versione 1.27.3 — 20 dicembre 2026
 
 ### Migliorato
 - La piazza del tuo comune dice quante persone mancano per aprirla

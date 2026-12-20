@@ -4,7 +4,12 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.27.0 — 20 dicembre 2026 *(ultima versione)*
+## Versione 1.27.1 — 20 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Le piazze sono aperte: la prima volta un fumetto ti mostra dove trovare quella della tua città
+
+## Versione 1.27.0 — 20 dicembre 2026
 
 ### Novità
 - Il giro dell'app a storie animate: sondaggi, cerchia, Barometro, giochi, Radar e Piazze in pochi tocchi

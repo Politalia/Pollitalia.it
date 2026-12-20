@@ -4,7 +4,12 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.27.2 — 20 dicembre 2026 *(ultima versione)*
+## Versione 1.27.3 — 20 dicembre 2026 *(ultima versione)*
+
+### Migliorato
+- La piazza del tuo comune dice quante persone mancano per aprirla
+
+## Versione 1.27.2 — 20 dicembre 2026
 
 ### Migliorato
 - Le GIF arrivano subito: quelle del momento sono già pronte quando apri una chat o la piazza

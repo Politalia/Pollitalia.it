@@ -4,7 +4,14 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.28.0 — 20 dicembre 2026 *(ultima versione)*
+## Versione 1.28.1 — 21 dicembre 2026 *(ultima versione)*
+
+### Migliorato
+- Un controllo automatico ci segnala i commenti e i sondaggi da guardare: cosa togliere lo decide sempre una persona
+- L'app è più protetta da chi prova a caricarla di richieste
+- Privacy aggiornata al 21 dicembre: spiega anche questo controllo
+
+## Versione 1.28.0 — 20 dicembre 2026
 
 ### Novità
 - Pollitalia ora è solo app: dal sito trovi «Scarica ora» con App Store e Google Play, e dal computer il QR

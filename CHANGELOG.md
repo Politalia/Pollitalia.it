@@ -4,7 +4,18 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.27.4 — 20 dicembre 2026 *(ultima versione)*
+## Versione 1.28.0 — 20 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Pollitalia ora è solo app: dal sito trovi «Scarica ora» con App Store e Google Play, e dal computer il QR
+
+### Migliorato
+- Se qualcosa nell'app si rompe ce ne accorgiamo da soli, e lo sistemiamo prima
+
+### Corretto
+- L'email che arriva quando crei l'account parlava ancora dell'app «in arrivo»
+
+## Versione 1.27.4 — 20 dicembre 2026
 
 ### Migliorato
 - La prima volta nel Radar ti accoglie «Vediamo cosa ti piace»: il quiz parte quando tocchi Iniziamo

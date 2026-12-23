@@ -4,7 +4,25 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.28.1 — 21 dicembre 2026 *(ultima versione)*
+## Versione 1.28.4 — 23 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Puoi creare più sondaggi al giorno, e più sali di livello più ne crei
+
+## Versione 1.28.3 — 23 dicembre 2026
+
+### Corretto
+- Le segnalazioni per scherzo non tolgono più dal feed un sondaggio già controllato da noi
+- Chi rifà un contenuto nascosto non sfugge più alle segnalazioni
+
+## Versione 1.28.2 — 23 dicembre 2026
+
+### Corretto
+- Quando sali di livello lo vedi subito sul profilo
+- I sondaggi saltati sono gli stessi nel feed e nello Storico
+- Mentre crei un sondaggio, tocchi un punto vuoto e la tastiera si chiude
+
+## Versione 1.28.1 — 21 dicembre 2026
 
 ### Migliorato
 - Un controllo automatico ci segnala i commenti e i sondaggi da guardare: cosa togliere lo decide sempre una persona

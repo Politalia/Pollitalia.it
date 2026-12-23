@@ -4,7 +4,12 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.28.4 — 23 dicembre 2026 *(ultima versione)*
+## Versione 1.28.5 — 23 dicembre 2026 *(ultima versione)*
+
+### Cambiato
+- I primi 3 sondaggi della giornata ti danno punti per il livello. Dal quarto in poi puoi crearne ancora, ma senza punti
+
+## Versione 1.28.4 — 23 dicembre 2026
 
 ### Novità
 - Puoi creare più sondaggi al giorno, e più sali di livello più ne crei

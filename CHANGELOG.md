@@ -4,7 +4,12 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.28.5 — 23 dicembre 2026 *(ultima versione)*
+## Versione 1.28.6 — 24 dicembre 2026 *(ultima versione)*
+
+### Migliorato
+- La città apre il 1° gennaio: nella Sala trovi il conto alla rovescia aggiornato
+
+## Versione 1.28.5 — 23 dicembre 2026
 
 ### Cambiato
 - I primi 3 sondaggi della giornata ti danno punti per il livello. Dal quarto in poi puoi crearne ancora, ma senza punti

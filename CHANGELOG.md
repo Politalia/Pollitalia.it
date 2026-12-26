@@ -4,7 +4,15 @@ Tutte le novità, i miglioramenti e le correzioni — scritte per te, non per gl
 
 ---
 
-## Versione 1.28.6 — 24 dicembre 2026 *(ultima versione)*
+## Versione 1.29.0 — 26 dicembre 2026 *(ultima versione)*
+
+### Novità
+- Dopo qualche voto ti chiediamo se vuoi le notifiche, e ti diciamo a cosa servono. Puoi sempre rispondere «Non ora»
+
+### Migliorato
+- Le piazze si aprono più in fretta, e mentre aspetti vedi a che punto sono
+
+## Versione 1.28.6 — 24 dicembre 2026
 
 ### Migliorato
 - La città apre il 1° gennaio: nella Sala trovi il conto alla rovescia aggiornato
